@@ -1,0 +1,53 @@
+{
+    "name": "@toolarc/qrcode",
+    "version": "1.0.0",
+    "description": "A lightweight browser-based QR code generator and scanner. No server required, privacy-first.",
+    "main": "dist/index.js",
+    "module": "dist/index.esm.js",
+    "types": "dist/index.d.ts",
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "build": "rollup -c",
+        "dev": "rollup -c -w",
+        "test": "jest",
+        "prepublishOnly": "npm run build"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/toolarc/toolarc-qrcode.git"
+    },
+    "keywords": [
+        "qrcode",
+        "qr-code",
+        "qr",
+        "barcode",
+        "generator",
+        "scanner",
+        "decoder",
+        "browser",
+        "privacy",
+        "wifi",
+        "vcard"
+    ],
+    "author": "ToolArc <contact@662048.xyz>",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/toolarc/toolarc-qrcode/issues"
+    },
+    "homepage": "https://662048.xyz/tools/qr-code-hub/",
+    "devDependencies": {
+        "@rollup/plugin-commonjs": "^25.0.0",
+        "@rollup/plugin-node-resolve": "^15.0.0",
+        "@rollup/plugin-typescript": "^11.0.0",
+        "rollup": "^4.0.0",
+        "typescript": "^5.0.0"
+    },
+    "peerDependencies": {},
+    "engines": {
+        "node": ">=16"
+    }
+}
